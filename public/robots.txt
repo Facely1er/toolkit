@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://resources.cybercaution.com/sitemap.xml
+
+# Security tools
+Allow: /toolkit/*
+
+# Documentation
+Allow: /documentation/*
+
+# Guides
+Allow: /guides/*
+
+# Resources
+Allow: /resources/*
+
+# Prevent crawling of API endpoints
+Disallow: /api/*
+Disallow: /_next/
+Disallow: /node_modules/

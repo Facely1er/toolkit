@@ -1,0 +1,27 @@
+{
+  "name": "CyberCaution Resources Center",
+  "short_name": "CyberCaution Resources",
+  "description": "Professional security tools, documentation, and implementation guides",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#FF6B00",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["productivity", "security", "business"],
+  "icons": [
+    {
+      "src": "/cybercaution.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/cybercaution.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
